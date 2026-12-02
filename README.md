@@ -4,6 +4,7 @@
 A SQL-based analysis of Indian Premier League (IPL) match data covering 16 seasons (2008–2023), sourced from Kaggle. The project explores team performance, toss impact, venue stats, and player awards using structured queries on a single dataset.
 
 
+
 📁 Files
 
 File Description Cricket_data.csv Raw match dataset from Kaggle SQL_IPL_PROJECT.sql All SQL queries — setup + analysis
