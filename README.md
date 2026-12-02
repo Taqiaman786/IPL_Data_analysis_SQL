@@ -1,12 +1,13 @@
 # IPL_Data_analysis_SQL
 
-IPL_Data_analysis_SQL
 
 A SQL-based analysis of Indian Premier League (IPL) match data covering 16 seasons (2008–2023), sourced from Kaggle. The project explores team performance, toss impact, venue stats, and player awards using structured queries on a single dataset.
+
 
 📁 Files
 
 File Description Cricket_data.csv Raw match dataset from Kaggle SQL_IPL_PROJECT.sql All SQL queries — setup + analysis
+
 
 📦 About the Dataset
 
@@ -15,6 +16,7 @@ File Description Cricket_data.csv Raw match dataset from Kaggle SQL_IPL_PROJECT.
 • Records: ~1,002 matches
 
 • Seasons: 2008 – 2023
+
 
 Key Columns
 
@@ -34,6 +36,7 @@ Key Columns
 
 • home_captain / away_captain — Team captains
 
+
 🛠️ Setup
 
 sql
@@ -49,6 +52,7 @@ SET sql_safe_updates = 0;
 UPDATE cricket_data SET end_date = STR_TO_DATE(end_date, '%d-%m-%Y');
 
 ALTER TABLE cricket_data MODIFY end_date DATE;
+
 
 📊 Analysis Covered
 
@@ -72,6 +76,7 @@ ALTER TABLE cricket_data MODIFY end_date DATE;
 
 • ✅ Team with the most toss wins
 
+
 💡 Key Insights
 
 • Teams bowl first more often after winning the toss in modern IPL seasons
@@ -82,7 +87,9 @@ ALTER TABLE cricket_data MODIFY end_date DATE;
 
 • Toss advantage doesn't always translate into a match win
 
+
 🏏 IPL Match Conclusions
+
 
 🏆 Team Performance
 
@@ -90,11 +97,13 @@ ALTER TABLE cricket_data MODIFY end_date DATE;
 
 • New franchises like GT (Gujarat Titans) showed strong performance in recent seasons
 
+
 🎲 Toss Impact
 
 • Winning the toss does not guarantee winning the match
 
 • Most captains prefer to bowl first after winning the toss, especially in night matches — likely due to dew factor
+
 
 🏟️ Venues
 
@@ -102,11 +111,13 @@ ALTER TABLE cricket_data MODIFY end_date DATE;
 
 • Home advantage plays a role — teams tend to perform better on familiar pitches
 
+
 🏅 Player of the Match
 
 • A small set of star players win the majority of awards, showing individual brilliance is concentrated
 
 • All-rounders tend to dominate POM awards over pure batters or bowlers
+
 
 🎯 Batting vs Chasing
 
@@ -114,8 +125,11 @@ ALTER TABLE cricket_data MODIFY end_date DATE;
 
 • Highest scores in 1st innings are often very high (200+), yet teams successfully chase them
 
+
 📅 Overall
 
 • IPL has grown massively from 2008 to 2023 in terms of match quality, scores, and competition
+
+• The tournament remains highly unpredictable — making it one of the most exciting T20 leagues in the world.
 
 • The tournament remains highly unpredictable — making it one of the most exciting T20 leagues in the world.
